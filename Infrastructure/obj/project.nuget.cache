@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "o17FMSw8TfE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Sohibjon\\Desktop\\examAdo\\Infrastructure\\Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Sohibjon\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Sohibjon\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Sohibjon\\.nuget\\packages\\npgsql\\9.0.3\\npgsql.9.0.3.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\Sohibjon\\Desktop\\examAdo\\Infrastructure\\Infrastructure.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Sohibjon\\Desktop\\examAdo\\Infrastructure\\Infrastructure.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
